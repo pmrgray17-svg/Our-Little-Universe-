@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Little Universe ❤️</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #16001f, #490b49, #180020);
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 35px 20px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.page.active {
+    display: flex;
+}
+
+h1 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    max-width: 300px;
+    padding: 15px;
+    margin: 8px;
+    border: none;
+    border-radius: 25px;
+    text-align: center;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 28px;
+    margin: 10px;
+    border: none;
+    border-radius: 30px;
+    background: #ff5caa;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff238f;
+    transform: scale(1.05);
+}
+
+.card {
+    width: 100%;
+    max-width: 400px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(255,100,180,0.2);
+}
+
+.heart {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.message {
+    color: #ffb6dc;
+    margin-top: 15px;
+}
+
+.photo-box {
+    width: 100%;
+    max-width: 300px;
+    height: 190px;
+    margin: 12px auto;
+    border: 2px dashed #ff9bd0;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffc8e5;
+    padding: 15px;
+}
+
+.small {
+    font-size: 13px;
+    color: #ffc5e3;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1: LOGIN -->
+
+<section id="login" class="page active">
+
+<div class="card">
+
+<div class="heart">❤️</div>
+
+<h1>Welcome, My Love</h1>
+
+<p>
+This little universe was created
+just for you.
+</p>
+
+<input
+type="text"
+id="username"
+placeholder="Your Username"
+>
+
+<input
+type="password"
+id="password"
+placeholder="Your Password"
+>
+
+<br>
+
+<button onclick="login()">
+Enter My World ❤️
+</button>
+
+<p id="error" class="message"></p>
+
+<p class="small">
+Only one special person belongs here.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- PAGE 2: WELCOME -->
+
+<section id="welcome" class="page">
+
+<div class="card">
+
+<div class="heart">💗</div>
+
+<h1>Hello, My Universe!</h1>
+
+<p>
+Hi, my love!
+
+I'm so happy that you made it here.
+
+I made this little website
+because you deserve something special.
+</p>
+
+<p>
+Are you ready to explore our little world?
+</p>
+
+<button onclick="showPage('story')">
+Let's Begin ❤️
+</button>
+
+</div>
+
+</section>
+
+
+<!-- PAGE 3: OUR STORY -->
+
+<section id="story" class="page">
+
+<div class="card">
+
+<h1>Our Story 💑</h1>
+
+<p>
+Every beautiful story has a beginning.
+
+And one of my favorite stories
+is the story of us.
+</p>
+
+<p>
+From the first moment we met
+to all the memories we've created,
+I wouldn't trade them for anything.
+</p>
+
+<p>
+You became someone very special
+in my life.
+</p>
+
+<button onclick="showPage('memories')">
+See Our Memories 📸
+</button>
+
+<button onclick="showPage('welcome')">
+Back
+</button>
+
+</div>
+
+</section>
+
+
+<!-- PAGE 4: MEMORIES -->
+
+<section id="memories" class="page">
+
+<div class="card">
+
+<h1>Our Memories 📷</h1>
+
+<p>
+A little collection of moments
+that I never want to forget.
+</p>
+
+<div class="photo-box">
+📸 Our First Picture
+</div>
+
+<div class="photo-box">
+💕 Our Favorite Memory
+</div>
+
+<div class="photo-box">
+🥰 Another Beautiful Moment
+</div>
+
+<p class="small">
+Our pictures will be added here.
+</p>
+
+<button onclick="showPage('letter')">
+Read My Letter 💌
+</button>
+
+<button onclick="showPage('story')">
+Back
+</button>
+
+</div>
+
+</section>
+
+
+<!-- PAGE 5: LOVE LETTER -->
+
+<section id="letter" class="page">
+
+<div class="card">
+
+<div class="heart">💌</div>
+
+<h1>A Letter For You</h1>
+
+<p>
+My love,
+</p>
+
+<p>
+I may not be perfect.
+I may not always know the right words
+to say, but I want you to know
+how important you are to me.
+</p>
+
+<p>
+Even when distance separates us,
+my heart will always find its way to you.
+</p>
+
+<p>
+Thank you for being part of my life.
+Thank you for being you.
+</p>
+
+<p>
+I have one very special question
+to ask you...
+</p>
+
+<button onclick="showPage('proposal')">
+Open My Question ❤️
+</button>
+
+<button onclick="showPage('memories')">
+Back
+</button>
+
+</div>
+
+</section>
+
+
+<!-- PAGE 6: PROPOSAL -->
+
+<section id="proposal" class="page">
+
+<div class="card">
+
+<div class="heart">💍</div>
+
+<h1>My Forever Question</h1>
+
+<p>
+Out of all the people in this world,
+you are the one I want beside me.
+</p>
+
+<p>
+I want to build a future with you.
+I want to grow old with you.
+I want to choose you every single day.
+</p>
+
+<h2>
+Will You Marry Me?
+</h2>
+
+<button onclick="showPage('yes')">
+YES! ❤️
+</button>
+
+<button onclick="showPage('proposal')">
+I need to think... 🥺
+</button>
+
+</div>
+
+</section>
+
+
+<!-- PAGE 7: FINAL -->
+
+<section id="yes" class="page">
+
+<div class="card">
+
+<div class="heart">💍❤️</div>
+
+<h1>YOU MADE ME THE HAPPIEST!</h1>
+
+<p>
+I can't wait for our forever.
+</p>
+
+<p>
+This is only the beginning
+of our beautiful story.
+</p>
+
+<h2>
+I LOVE YOU SO MUCH!
+</h2>
+
+<p>
+Forever yours. ❤️
+</p>
+
+</div>
+
+</section>
+
+
+<script>
+
+// LOGIN INFORMATION
+
+const correctUsername = "myuniverse";
+
+const correctPassword = "myforeverlalove2026";
+
+
+// LOGIN FUNCTION
+
+function login() {
+
+    let user = document.getElementById("username").value;
+
+    let pass = document.getElementById("password").value;
+
+    if (
+        user === correctUsername &&
+        pass === correctPassword
+    ) {
+
+        showPage("welcome");
+
+    } else {
+
+        document.getElementById("error").innerText =
+        "Wrong username or password. Try again, my love ❤️";
+
+    }
+
+}
+
+
+// PAGE NAVIGATION
+
+function showPage(pageId) {
+
+    let pages = document.querySelectorAll(".page");
+
+    pages.forEach(function(page) {
+
+        page.classList.remove("active");
+
+    });
+
+    document.getElementById(pageId).classList.add("active");
+
+    window.scrollTo(0, 0);
+
+}
+
+</script>
+
+</body>
+</html>
