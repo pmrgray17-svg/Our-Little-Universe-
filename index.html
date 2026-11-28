@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Universe ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #fce4ec, #fff0e5, #f8dce8);
+    padding: 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 380px;
+    background: rgba(255,255,255,0.85);
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(150,70,100,0.15);
+}
+
+.heart {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #b45c79;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #98717e;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #e9c5d1;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    background: #bd718b;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+#message {
+    color: #bd5274;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.footer {
+    margin-top: 30px;
+    color: #b88a99;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+    <div class="heart">❤️</div>
+
+    <h1>Our Little Universe</h1>
+
+    <p class="subtitle">
+        A little place made just for us.
+        Only you belong here.
+    </p>
+
+    <input
+        type="text"
+        id="username"
+        placeholder="Your username"
+    >
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Your password"
+    >
+
+    <button onclick="login()">
+        ENTER OUR WORLD ❤️
+    </button>
+
+    <p id="message"></p>
+
+    <div class="footer">
+        Made with love, just for you.
+    </div>
+
+</div>
+
+<script>
+const correctUsername = "myuniverse";
+const correctPassword = "myforeverlalove2026";
+
+function login() {
+
+    const username =
+        document.getElementById("username").value;
+
+    const password =
+        document.getElementById("password").value;
+
+    if (
+        username === correctUsername &&
+        password === correctPassword
+    ) {
+        document.getElementById("message").innerHTML =
+        
+            "Welcome, my love! ❤️";
+
+        // Next step: Open our home page
+    } else {
+        document.getElementById("message").innerHTML =
+            "Oops! Check your username and password. 💗";
+    }
+}
+</script>
+
+</body>
+</html>
