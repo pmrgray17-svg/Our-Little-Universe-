@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Universe ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffd6e7, #f7a8c8);
+}
+
+.login-box {
+    width: 90%;
+    max-width: 380px;
+    padding: 35px 25px;
+    background: white;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 35px #b94d7c44;
+}
+
+.heart {
+    font-size: 55px;
+}
+
+h1 {
+    color: #e75480;
+}
+
+p {
+    color: #777;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ffc0d5;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #e75480;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+#error {
+    color: red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+    <div class="heart">❤️</div>
+
+    <h1>My Universe</h1>
+    <p>A little world made just for you.</p>
+
+    <input id="username" type="text"
+    placeholder="Your username">
+
+    <input id="password" type="password"
+    placeholder="Your password">
+
+    <button onclick="login()">Enter My World ❤️</button>
+
+    <p id="error"></p>
+</div>
+
+<script>
+function login() {
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+
+    if (username === "myuniverse" &&
+        password === "myforeverlalove2026") {
+
+        document.body.innerHTML = `
+        <div style="text-align:center;padding:30px;color:#e75480">
+            <h1>Welcome to My Universe ❤️</h1>
+            <p>You are the most special person in my world.</p>
+        </div>`;
+    } else {
+        document.getElementById("error").innerText =
+        "Incorrect username or password ❤️";
+    }
+}
+</script>
+
+</body>
+</html>
